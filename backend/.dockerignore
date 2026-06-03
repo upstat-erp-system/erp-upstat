@@ -1,0 +1,16 @@
+node_modules
+dist
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+.env
+.env.local
+.git
+.github
+*.md
+coverage
+.vscode
+*.test.ts
+*.spec.ts
+scripts
